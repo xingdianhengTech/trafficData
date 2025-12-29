@@ -1,0 +1,32 @@
+{
+	"data":[
+  { "violation": "超速行驶", "points": 3, "fine": 200, "penalty": true, "additional": "可能被扣车", "reference": true },
+  { "violation": "酒驾", "points": 6, "fine": 1000, "penalty": true, "additional": "可能被拘留", "reference": true },
+  { "violation": "无证驾驶", "points": 12, "fine": 2000, "penalty": true, "additional": "可能面临刑事处罚", "reference": true },
+  { "violation": "不系安全带", "points": 2, "fine": 50, "penalty": false, "additional": "", "reference": true },
+  { "violation": "闯红灯", "points": 6, "fine": 200, "penalty": true, "additional": "可能导致驾驶证吊销", "reference": true },
+  { "violation": "逆向行驶", "points": 3, "fine": 200, "penalty": true, "additional": "可能扣车", "reference": true },
+  { "violation": "违法停车", "points": 0, "fine": 100, "penalty": false, "additional": "", "reference": false },
+  { "violation": "超载", "points": 3, "fine": 500, "penalty": true, "additional": "可能需要卸货", "reference": true },
+  { "violation": "未使用儿童座椅", "points": 0, "fine": 200, "penalty": false, "additional": "", "reference": false },
+  { "violation": "违法超车", "points": 3, "fine": 200, "penalty": true, "additional": "可能导致事故责任", "reference": true },
+  { "violation": "开车打电话", "points": 0, "fine": 200, "penalty": false, "additional": "", "reference": false },
+  { "violation": "无牌照车辆", "points": 6, "fine": 500, "penalty": true, "additional": "可能扣车", "reference": true },
+  { "violation": "驾驶未登记车辆", "points": 6, "fine": 1000, "penalty": true, "additional": "可能需要重新注册", "reference": true },
+  { "violation": "非法改装车辆", "points": 6, "fine": 2000, "penalty": true, "additional": "车辆可能被强制拆除改装部分", "reference": true },
+  { "violation": "未按规定年检", "points": 0, "fine": 500, "penalty": false, "additional": "", "reference": false },
+  { "violation": "不使用后视镜", "points": 0, "fine": 100, "penalty": false, "additional": "", "reference": false },
+  { "violation": "乱丢杂物", "points": 0, "fine": 50, "penalty": false, "additional": "", "reference": false },
+  { "violation": "交通事故逃逸", "points": 12, "fine": 2000, "penalty": true, "additional": "可能面临刑事诉讼", "reference": true },
+  { "violation": "非法搭载乘客", "points": 6, "fine": 500, "penalty": true, "additional": "可能面临扣车", "reference": true },
+  { "violation": "未按规定停车", "points": 0, "fine": 100, "penalty": false, "additional": "", "reference": false },
+  { "violation": "未按照标线行驶", "points": 0, "fine": 100, "penalty": false, "additional": "", "reference": false },
+  { "violation": "强行变道", "points": 3, "fine": 200, "penalty": true, "additional": "可能导致事故责任", "reference": true },
+  { "violation": "擅自拆卸环保标志", "points": 6, "fine": 1000, "penalty": true, "additional": "可能面临刑事处罚", "reference": true },
+  { "violation": "驾驶无效证件", "points": 12, "fine": 1000, "penalty": true, "additional": "可能面临刑事处罚", "reference": true },
+  { "violation": "驾驶时未保持安全距离", "points": 0, "fine": 50, "penalty": false, "additional": "", "reference": false },
+  { "violation": "违章掉头", "points": 0, "fine": 200, "penalty": false, "additional": "", "reference": false }
+]
+
+
+}
